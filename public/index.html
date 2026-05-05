@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://kit.fontawesome.com/0413e49eaf.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script src="index.js"></script>
+</head>
+<body>
+    <header>
+        <h2>Football Database</h2>
+        <div class="tab">
+            <button class="tablinks" onclick="openCity(event, 'Players')"><i class="fas fa-person fa-xl"></i><br>Players</button>
+            <button class="tablinks" onclick="openCity(event, 'Clubs')"><i class="far fa-house fa-xl"></i><br>Clubs</button>
+            <button class="tablinks" onclick="openCity(event, 'Managers')"><i class="far fa-futbol fa-xl"></i><br>Managers</button>
+        </div>
+    </header>
+    <div id="Players" class="tabcontent">
+        <table>
+            <tr style="background-color: #0f0f0f">
+                <th style="width:400px">Name</th>
+                <th style="width:300px">Country</th>
+                <th style="width:300px">Club</th>
+                <th style="width:100px">Age</th>
+                <th style="width:100px">Position</th>
+            </tr>
+            <tr style="background-color: #1f1f1f">
+                <th>Tolu Arokodare</th>
+                <th>Nigeria</th>
+                <th>Wolverhampton Wanderers</th>
+                <th>25</th>
+                <th>ST</th>
+            </tr>
+            <tr style="background-color: #2e2e2e">
+                <th>Harvey Barnes</th>
+                <th>England</th>
+                <th>Newcastle United</th>
+                <th>28</th>
+                <th>LW</th>
+            </tr>
+            <tr style="background-color: #1f1f1f">
+                <th>Antonee Robinson</th>
+                <th>United States</th>
+                <th>Fulham</th>
+                <th>28</th>
+                <th>LB</th>
+            </tr>
+            <tr style="background-color: #2e2e2e">
+                <th>David Raya</th>
+                <th>Spain</th>
+                <th>Arsenal</th>
+                <th>30</th>
+                <th>GK</th>
+            </tr>
+        </table>
+    </div>
+    <div id="Clubs" class="tabcontent">
+        <table>
+            <tr style="background-color: #0f0f0f">
+                <th style="width:350px">Name</th>
+                <th style="width:300px">Country</th>
+                <th style="width:300px">City</th>
+                <th style="width:250px">Founding Year</th>
+            </tr>
+            <tr style="background-color: #1f1f1f">
+                <th>Manchester City</th>
+                <th>England</th>
+                <th>Manchester</th>
+                <th>1880</th>
+            </tr>
+            <tr style="background-color: #2e2e2e">
+                <th>Chelsea</th>
+                <th>England</th>
+                <th>London</th>
+                <th>1905</th>
+            </tr>
+            <tr style="background-color: #1f1f1f">
+                <th>Tottenham Hotspur</th>
+                <th>England</th>
+                <th>London</th>
+                <th>1882</th>
+            </tr>
+            <tr style="background-color: #2e2e2e">
+                <th>Everton</th>
+                <th>England</th>
+                <th>Liverpool</th>
+                <th>1878</th>
+            </tr>
+        </table>
+    </div>
+    <div id="Managers" class="tabcontent">
+        <table>
+            <tr style="background-color: #0f0f0f">
+                <th style="width:400px">Name</th>
+                <th style="width:350px">Country</th>
+                <th style="width:350px">Club</th>
+                <th style="width:100px">Age</th>
+            </tr>
+            <tr style="background-color: #1f1f1f">
+                <th>Pep Guardiola</th>
+                <th>Spain</th>
+                <th>Manchester City</th>
+                <th>55</th>
+            </tr>
+            <tr style="background-color: #2e2e2e">
+                <th>Mikel Arteta</th>
+                <th>Spain</th>
+                <th>Arsenal</th>
+                <th>43</th>
+            </tr>
+            <tr style="background-color: #1f1f1f">
+                <th>David Moyes</th>
+                <th>Scotland</th>
+                <th>Everton</th>
+                <th>62</th>
+            </tr>
+            <tr style="background-color: #2e2e2e">
+                <th>Nuno Espirito Santo</th>
+                <th>Portugal</th>
+                <th>West Ham United</th>
+                <th>52</th>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

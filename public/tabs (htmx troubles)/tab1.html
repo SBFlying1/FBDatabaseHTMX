@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://kit.fontawesome.com/0413e49eaf.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script src="index.js"></script>
+    <script src="https://unpkg.com/htmx.org@1.9.11"></script>
+</head>
+<body>
+    <header>
+        <h2>Football Database</h2>
+        <div class="tab-list" role="tablist">
+            <button hx-get="/tab1" class="selected" role="tab" aria-selected="true" aria-controls="tab-content">Players</button>
+            <button hx-get="/tab2" role="tab" aria-selected="false" aria-controls="tab-content">Clubs</button>
+            <button hx-get="/tab3" role="tab" aria-selected="false" aria-controls="tab-content">Managers</button>
+        </div>
+    </header>
+    <div id="tab-content" role="tabpanel" class="tab-content">
+        <table>
+            <tr style="background-color: #0f0f0f">
+                <th style="width:400px">Name</th>
+                <th style="width:300px">Country</th>
+                <th style="width:300px">Club</th>
+                <th style="width:100px">Age</th>
+                <th style="width:100px">Position</th>
+            </tr>
+            <tr style="background-color: #1f1f1f">
+                <th>Tolu Arokodare</th>
+                <th>Nigeria</th>
+                <th>Wolverhampton Wanderers</th>
+                <th>25</th>
+                <th>ST</th>
+            </tr>
+            <tr style="background-color: #2e2e2e">
+                <th>Harvey Barnes</th>
+                <th>England</th>
+                <th>Newcastle United</th>
+                <th>28</th>
+                <th>LW</th>
+            </tr>
+            <tr style="background-color: #1f1f1f">
+                <th>Antonee Robinson</th>
+                <th>United States</th>
+                <th>Fulham</th>
+                <th>28</th>
+                <th>LB</th>
+            </tr>
+            <tr style="background-color: #2e2e2e">
+                <th>David Raya</th>
+                <th>Spain</th>
+                <th>Arsenal</th>
+                <th>30</th>
+                <th>GK</th>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

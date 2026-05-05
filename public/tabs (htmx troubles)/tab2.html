@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://kit.fontawesome.com/0413e49eaf.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script src="index.js"></script>
+    <script src="https://unpkg.com/htmx.org@1.9.11"></script>
+</head>
+<body>
+    <header>
+        <h2>Football Database</h2>
+        <div class="tab-list" role="tablist">
+            <button hx-get="/tab1" class="selected" role="tab" aria-selected="true" aria-controls="tab-content">Players</button>
+            <button hx-get="/tab2" role="tab" aria-selected="false" aria-controls="tab-content">Clubs</button>
+            <button hx-get="/tab3" role="tab" aria-selected="false" aria-controls="tab-content">Managers</button>
+        </div>
+    </header>
+    <div id="tab-content" role="tabpanel" class="tab-content">
+        <table>
+            <tr style="background-color: #0f0f0f">
+                <th style="width:350px">Name</th>
+                <th style="width:300px">Country</th>
+                <th style="width:300px">City</th>
+                <th style="width:250px">Founding Year</th>
+            </tr>
+            <tr style="background-color: #1f1f1f">
+                <th>Manchester City</th>
+                <th>England</th>
+                <th>Manchester</th>
+                <th>1880</th>
+            </tr>
+            <tr style="background-color: #2e2e2e">
+                <th>Chelsea</th>
+                <th>England</th>
+                <th>London</th>
+                <th>1905</th>
+            </tr>
+            <tr style="background-color: #1f1f1f">
+                <th>Tottenham Hotspur</th>
+                <th>England</th>
+                <th>London</th>
+                <th>1882</th>
+            </tr>
+            <tr style="background-color: #2e2e2e">
+                <th>Everton</th>
+                <th>England</th>
+                <th>Liverpool</th>
+                <th>1878</th>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
